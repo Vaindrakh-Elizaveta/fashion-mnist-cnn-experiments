@@ -1,7 +1,5 @@
 ﻿Модель,Shirt → T-shirt/top,T-shirt/top → Shirt,Всего ошибок между классами
-F-A baseline,120,103,223
-EDNNA +1000,103,121,224
-EDNNA +20%,114,103,217
-EDNNA +30%,90,105,195
-Random uniform,104,104,208
-Random by error class,90,110,200
+"F-A baseline, 5000",127,100,227
+"EDNNA, F-A=5000",131,86,217
+"Random uniform, F-A=5000",122,113,235
+"Random by error class, F-A=5000",108,121,229

@@ -1,0 +1,37 @@
+{
+  "experiment": "Random by error class",
+  "selection_method": "error_proportional_random",
+  "selection_seed": 2027,
+  "train_seed": 3000,
+  "initial_train_size": 5000,
+  "selected_count": 1500,
+  "final_train_size": 6500,
+  "selection_metadata": {
+    "error_class_counts": [
+      19,
+      2,
+      26,
+      5,
+      19,
+      1,
+      50,
+      0,
+      2,
+      7
+    ],
+    "class_quotas": [
+      218,
+      23,
+      298,
+      57,
+      218,
+      11,
+      572,
+      0,
+      23,
+      80
+    ]
+  },
+  "stop_reason": "fixed_budget",
+  "device": "cuda"
+}

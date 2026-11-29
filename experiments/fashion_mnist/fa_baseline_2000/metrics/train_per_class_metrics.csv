@@ -1,0 +1,11 @@
+class_id,class_name,recall,accuracy,support,true_positive,false_positive,false_negative
+0,T-shirt/top,0.96,0.994,200,192,4,8
+1,Trouser,0.995,0.9995,200,199,0,1
+2,Pullover,0.955,0.9925,200,191,6,9
+3,Dress,1.0,0.997,200,200,6,0
+4,Coat,0.985,0.994,200,197,9,3
+5,Sandal,0.995,0.9995,200,199,0,1
+6,Shirt,0.945,0.991,200,189,7,11
+7,Sneaker,1.0,0.999,200,200,2,0
+8,Bag,1.0,1.0,200,200,0,0
+9,Ankle boot,0.995,0.9995,200,199,0,1

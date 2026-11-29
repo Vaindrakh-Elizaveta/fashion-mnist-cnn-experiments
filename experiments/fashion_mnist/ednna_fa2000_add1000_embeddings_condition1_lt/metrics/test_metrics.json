@@ -1,0 +1,14 @@
+{
+  "experiment": "EDNNA",
+  "run_name": "ednna_fa2000_add1000_embeddings_condition1_lt",
+  "fa_train_size": 2000,
+  "selection_representation": "embeddings",
+  "selection_condition_id": "condition1_lt",
+  "acceptance_condition": "candidate_distance < wrong_class_distance",
+  "train_size": 3000,
+  "test_size": 10000,
+  "selected_count": 1000,
+  "test_accuracy": 0.8646,
+  "macro_f1": 0.8654117298958542,
+  "seed": 42
+}

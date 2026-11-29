@@ -1,0 +1,13 @@
+{
+  "experiment": "F-A baseline",
+  "train_size": 5000,
+  "validation_size": 6000,
+  "test_size": 10000,
+  "checkpoint_epoch": 38,
+  "checkpoint_stage": 2,
+  "validation_loss": 0.31696419437726336,
+  "validation_accuracy": 0.8896666666666667,
+  "test_accuracy": 0.88,
+  "macro_f1": 0.8799125471778154,
+  "seed": 42
+}

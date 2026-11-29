@@ -1,0 +1,9 @@
+{
+  "experiment": "EDNNA",
+  "train_size": 6500,
+  "test_size": 10000,
+  "selected_count": 1500,
+  "test_accuracy": 0.8854,
+  "macro_f1": 0.8852134918066332,
+  "seed": 42
+}

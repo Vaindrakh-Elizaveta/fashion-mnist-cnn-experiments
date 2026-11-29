@@ -1,0 +1,16 @@
+{
+  "experiment": "Random uniform",
+  "train_size": 6500,
+  "validation_size": 6000,
+  "test_size": 10000,
+  "selected_count": 1500,
+  "checkpoint_epoch": 25,
+  "checkpoint_stage": 2,
+  "validation_loss": 0.2952180680433909,
+  "validation_accuracy": 0.8976666666666666,
+  "test_accuracy": 0.8823,
+  "macro_f1": 0.8825736997195783,
+  "selection_method": "uniform_random",
+  "selection_seed": 2026,
+  "train_seed": 3000
+}

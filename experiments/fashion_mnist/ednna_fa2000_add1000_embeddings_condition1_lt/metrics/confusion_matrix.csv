@@ -1,0 +1,11 @@
+true_class,T-shirt/top,Trouser,Pullover,Dress,Coat,Sandal,Shirt,Sneaker,Bag,Ankle boot
+T-shirt/top,799,0,23,13,7,6,144,0,8,0
+Trouser,3,969,2,14,3,0,6,0,2,1
+Pullover,18,1,788,8,70,1,109,0,5,0
+Dress,28,16,17,816,60,0,60,0,3,0
+Coat,1,1,80,19,821,0,74,0,4,0
+Sandal,0,0,0,0,0,943,0,27,4,26
+Shirt,118,1,60,15,92,0,688,0,26,0
+Sneaker,0,0,0,0,0,43,0,903,1,53
+Bag,3,2,2,11,6,6,6,2,959,3
+Ankle boot,0,0,0,0,0,11,0,28,1,960

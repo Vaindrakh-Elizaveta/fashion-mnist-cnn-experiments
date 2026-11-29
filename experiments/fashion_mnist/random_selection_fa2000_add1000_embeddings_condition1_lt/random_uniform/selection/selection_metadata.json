@@ -1,0 +1,18 @@
+{
+  "experiment": "Random uniform",
+  "initial_dataset": "F-A",
+  "reference_ednna_run": "ednna_fa2000_add1000_embeddings_condition1_lt",
+  "reference_selection_representation": "embeddings",
+  "reference_selection_condition_id": "condition1_lt",
+  "selection_method": "uniform_random",
+  "selection_seed": 2026,
+  "train_seed": 3000,
+  "initial_train_size": 2000,
+  "selected_count": 1000,
+  "final_train_size": 3000,
+  "selection_metadata": {
+    "selection_count": 1000
+  },
+  "stop_reason": "fixed_budget",
+  "device": "cuda"
+}

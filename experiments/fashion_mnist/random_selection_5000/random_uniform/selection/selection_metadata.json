@@ -1,0 +1,14 @@
+{
+  "experiment": "Random uniform",
+  "selection_method": "uniform_random",
+  "selection_seed": 2026,
+  "train_seed": 3000,
+  "initial_train_size": 5000,
+  "selected_count": 1500,
+  "final_train_size": 6500,
+  "selection_metadata": {
+    "selection_count": 1500
+  },
+  "stop_reason": "fixed_budget",
+  "device": "cuda"
+}

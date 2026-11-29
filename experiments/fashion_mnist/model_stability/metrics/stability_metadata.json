@@ -17,52 +17,52 @@
     {
       "run": 1,
       "seed": 42,
-      "best_epoch": 14,
-      "best_stage": 1,
-      "validation_loss": 0.27486505142847695,
-      "validation_accuracy": 0.9015,
-      "control_accuracy": 0.9015,
-      "error_count": 591
+      "best_epoch": 38,
+      "best_stage": 2,
+      "validation_loss": 0.3759262417157491,
+      "validation_accuracy": 0.8708333333333333,
+      "control_accuracy": 0.8708333333333333,
+      "error_count": 775
     },
     {
       "run": 2,
       "seed": 43,
-      "best_epoch": 16,
-      "best_stage": 1,
-      "validation_loss": 0.28206587958335877,
-      "validation_accuracy": 0.903,
-      "control_accuracy": 0.903,
-      "error_count": 582
+      "best_epoch": 39,
+      "best_stage": 2,
+      "validation_loss": 0.378647096713384,
+      "validation_accuracy": 0.8688333333333333,
+      "control_accuracy": 0.8688333333333333,
+      "error_count": 787
     },
     {
       "run": 3,
       "seed": 44,
-      "best_epoch": 31,
+      "best_epoch": 44,
       "best_stage": 2,
-      "validation_loss": 0.27071920041243236,
-      "validation_accuracy": 0.9031666666666667,
-      "control_accuracy": 0.9031666666666667,
-      "error_count": 581
+      "validation_loss": 0.3782493115266164,
+      "validation_accuracy": 0.8658333333333333,
+      "control_accuracy": 0.8658333333333333,
+      "error_count": 805
     },
     {
       "run": 4,
       "seed": 45,
-      "best_epoch": 28,
+      "best_epoch": 33,
       "best_stage": 2,
-      "validation_loss": 0.28228928287823996,
-      "validation_accuracy": 0.9056666666666666,
-      "control_accuracy": 0.9056666666666666,
-      "error_count": 566
+      "validation_loss": 0.3754498645464579,
+      "validation_accuracy": 0.8693333333333333,
+      "control_accuracy": 0.8693333333333333,
+      "error_count": 784
     },
     {
       "run": 5,
       "seed": 46,
-      "best_epoch": 26,
+      "best_epoch": 33,
       "best_stage": 2,
-      "validation_loss": 0.280351476709048,
-      "validation_accuracy": 0.9055,
-      "control_accuracy": 0.9055,
-      "error_count": 567
+      "validation_loss": 0.38832878311475116,
+      "validation_accuracy": 0.864,
+      "control_accuracy": 0.864,
+      "error_count": 816
     }
   ],
   "q_average_by_class": [
@@ -70,71 +70,71 @@
       "class_id": 0,
       "class_name": "T-shirt/top",
       "class_size": 600,
-      "errors_in_at_least_one_model": 129,
-      "q_average": 0.5953488372093024
+      "errors_in_at_least_one_model": 139,
+      "q_average": 0.6345323741007195
     },
     {
       "class_id": 1,
       "class_name": "Trouser",
       "class_size": 600,
-      "errors_in_at_least_one_model": 17,
-      "q_average": 0.7294117647058824
+      "errors_in_at_least_one_model": 22,
+      "q_average": 0.7545454545454546
     },
     {
       "class_id": 2,
       "class_name": "Pullover",
       "class_size": 600,
-      "errors_in_at_least_one_model": 158,
-      "q_average": 0.6278481012658227
+      "errors_in_at_least_one_model": 190,
+      "q_average": 0.6715789473684213
     },
     {
       "class_id": 3,
       "class_name": "Dress",
       "class_size": 600,
-      "errors_in_at_least_one_model": 94,
-      "q_average": 0.6127659574468086
+      "errors_in_at_least_one_model": 116,
+      "q_average": 0.6689655172413794
     },
     {
       "class_id": 4,
       "class_name": "Coat",
       "class_size": 600,
-      "errors_in_at_least_one_model": 156,
-      "q_average": 0.5884615384615385
+      "errors_in_at_least_one_model": 192,
+      "q_average": 0.6479166666666667
     },
     {
       "class_id": 5,
       "class_name": "Sandal",
       "class_size": 600,
-      "errors_in_at_least_one_model": 32,
-      "q_average": 0.5375000000000001
+      "errors_in_at_least_one_model": 44,
+      "q_average": 0.5727272727272728
     },
     {
       "class_id": 6,
       "class_name": "Shirt",
       "class_size": 600,
-      "errors_in_at_least_one_model": 255,
-      "q_average": 0.6352941176470588
+      "errors_in_at_least_one_model": 320,
+      "q_average": 0.721875
     },
     {
       "class_id": 7,
       "class_name": "Sneaker",
       "class_size": 600,
-      "errors_in_at_least_one_model": 44,
-      "q_average": 0.4545454545454545
+      "errors_in_at_least_one_model": 84,
+      "q_average": 0.6142857142857144
     },
     {
       "class_id": 8,
       "class_name": "Bag",
       "class_size": 600,
-      "errors_in_at_least_one_model": 22,
-      "q_average": 0.6454545454545456
+      "errors_in_at_least_one_model": 37,
+      "q_average": 0.6594594594594594
     },
     {
       "class_id": 9,
       "class_name": "Ankle boot",
       "class_size": 600,
-      "errors_in_at_least_one_model": 40,
-      "q_average": 0.655
+      "errors_in_at_least_one_model": 34,
+      "q_average": 0.788235294117647
     }
   ]
 }

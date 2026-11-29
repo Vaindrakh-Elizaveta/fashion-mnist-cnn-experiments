@@ -1,0 +1,5 @@
+﻿Модель,Shirt → T-shirt/top,T-shirt/top → Shirt,Всего ошибок между классами
+"F-A baseline, 2000",139,116,255
+"EDNNA, F-A=2000, +1000, logits, condition 1 (<)",146,120,266
+"Random uniform, F-A=2000, +1000",137,105,242
+"Random by error class, F-A=2000, +1000",137,103,240
