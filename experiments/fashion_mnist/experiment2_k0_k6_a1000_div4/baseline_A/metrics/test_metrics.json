@@ -1,0 +1,15 @@
+{
+  "experiment": "Experiment 2 two-class",
+  "run_name": "baseline_A",
+  "class_1": "T-shirt/top",
+  "class_2": "Shirt",
+  "train_size": 1000,
+  "validation_size": 1200,
+  "test_size": 2000,
+  "validation_accuracy": 0.8583333333333333,
+  "test_accuracy": 0.8465,
+  "macro_f1": 0.8461673754074748,
+  "checkpoint_epoch": 7,
+  "checkpoint_stage": 1,
+  "seed": 42
+}

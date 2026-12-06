@@ -1,0 +1,22 @@
+{
+  "experiment": "Experiment 2 two-class",
+  "class_1_id": 0,
+  "class_1_name": "T-shirt/top",
+  "class_2_id": 6,
+  "class_2_name": "Shirt",
+  "initial_dataset": "A",
+  "candidate_dataset": "B",
+  "seed": 42,
+  "initial_A_size": 1000,
+  "B_size": 9800,
+  "added_per_class": 1000,
+  "selected_total": 2000,
+  "center_distance": 0.6477201282978058,
+  "threshold_divisor": 3.0,
+  "threshold": 0.21590670943260193,
+  "condition": "d_cos(C, f(x)) < d_cos(C1, C2) / 3",
+  "available_candidates": {
+    "T-shirt/top": 1000,
+    "Shirt": 1000
+  }
+}

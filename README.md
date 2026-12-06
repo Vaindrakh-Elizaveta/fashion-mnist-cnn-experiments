@@ -16,6 +16,7 @@
 - EDNNA для итеративного отбора дополнительных изображений;
 - равномерный случайный отбор такого же количества изображений;
 - случайный отбор по долям ошибок истинных классов;
+- отдельный бинарный эксперимент для двух наиболее путаемых классов `T-shirt/top` и `Shirt`;
 - итоговое сравнение Accuracy, Macro-F1 и направленных ошибок;
 - единая сводная таблица всех найденных экспериментов.
 
@@ -104,11 +105,34 @@ Fashion-MNIST разделён следующим образом:
 
 В конфигурации `F-A = 2000` EDNNA не уменьшил суммарное число ошибок между `Shirt` и `T-shirt/top` относительно baseline: для двух вариантов `condition1_lt` оно составило 262 и 266 против 255 у baseline. Поэтому по текущим данным преимущество EDNNA над случайным отбором не подтверждено.
 
+## Эксперимент 2: два наиболее путаемых класса
+
+В отдельном эксперименте из validation confusion matrix модели на `F-A` были выбраны два класса с наибольшим суммарным числом взаимных ошибок: `T-shirt/top` и `Shirt`. Обучение выполнялось как бинарная классификация с фиксированным seed `42`. Из `F-B` добавлялось одинаковое количество изображений каждого класса.
+
+Проверены два размера начальной выборки `A` и случайные сбалансированные контроли:
+
+| Метод | Размер A | Размер train | Validation Accuracy | Test Accuracy | Macro-F1 | Ошибки между классами |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline A | 1000 | 1000 | 0.8583 | 0.8465 | 0.8462 | 307 |
+| Отбор по центру `/3` | 1000 | 3000 | 0.9000 | 0.8695 | 0.8690 | 261 |
+| Случайный сбалансированный отбор | 1000 | 3000 | 0.8908 | 0.8695 | 0.8695 | 261 |
+| Baseline A | 2000 | 2000 | 0.8875 | 0.8690 | 0.8690 | 262 |
+| Отбор по центру `/2` | 2000 | 6000 | 0.9067 | 0.8880 | 0.8880 | 224 |
+| Случайный сбалансированный отбор | 2000 | 6000 | 0.9025 | 0.8765 | 0.8765 | 247 |
+
+Лучший результат получен при `A = 2000` и отборе по центру с условием `/2`: Test Accuracy выросла с `0.8690` до `0.8880`, а число взаимных ошибок уменьшилось с `262` до `224`. Этот результат лучше случайного сбалансированного отбора при том же размере train: `0.8880` против `0.8765` по Test Accuracy и `224` против `247` ошибок.
+
+При `A = 1000` отбор по центру `/3` и случайный отбор дали одинаковую Test Accuracy `0.8695`; случайный вариант имел немного больший Macro-F1. Поэтому преимущество отбора по центру не является универсальным и зависит от размера начальной выборки и строгости условия.
+
+Более строгие условия не всегда позволяют сформировать требуемую выборку: при `/4` для `A = 1000` не хватило кандидатов, а при `/3` для `A = 2000` также оказалось недостаточно объектов одного из классов. Сводная таблица сохранена в [`experiment2_two_class_comparison.csv`](experiments/fashion_mnist/comparison/experiment2_two_class_comparison.csv).
+
 ## Единая таблица экспериментов
 
 Сводная таблица собирается из metadata и метрик всех папок в `experiments/fashion_mnist/`:
 
 [`all_experiments_summary.csv`](experiments/fashion_mnist/comparison/all_experiments_summary.csv)
+
+Для бинарного эксперимента используется отдельная таблица [`experiment2_two_class_comparison.csv`](experiments/fashion_mnist/comparison/experiment2_two_class_comparison.csv), содержащая baseline, отбор по центру и случайный сбалансированный отбор для `A = 1000` и `A = 2000`.
 
 Она содержит начальный и итоговый размер train, число добавленных изображений, представление, условие EDNNA, финальную и лучшую validation accuracy, номер лучшей итерации, test accuracy, Macro-F1, направленные ошибки, причину остановки, seed и устройство. Для старых запусков, где конфигурация не была записана в metadata, указано `не записано`.
 
@@ -211,6 +235,10 @@ experiments/fashion_mnist/ednna_fa2000_add1000_logits_condition2_gt/
 experiments/fashion_mnist/random_selection_fa2000_add1000/
 experiments/fashion_mnist/random_selection/random_uniform/
 experiments/fashion_mnist/random_selection/random_by_error_class/
+experiments/fashion_mnist/experiment2_k0_k6_a1000_div3/
+experiments/fashion_mnist/experiment2_k0_k6_a1000_random_balanced/
+experiments/fashion_mnist/experiment2_k0_k6_a2000_div2/
+experiments/fashion_mnist/experiment2_k0_k6_a2000_random_balanced/
 experiments/fashion_mnist/comparison/
 ```
 
@@ -228,4 +256,5 @@ experiments/fashion_mnist/model_stability/figures/q_average_by_class.png
 experiments/fashion_mnist/comparison/all_models_comparison_with_random.csv
 experiments/fashion_mnist/comparison/directed_errors_comparison_with_random.csv
 experiments/fashion_mnist/comparison/all_experiments_summary.csv
+experiments/fashion_mnist/comparison/experiment2_two_class_comparison.csv
 ```

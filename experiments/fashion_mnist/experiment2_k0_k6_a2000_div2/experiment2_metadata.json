@@ -1,0 +1,52 @@
+{
+  "experiment": "Experiment 2 two-class",
+  "class_1_id": 0,
+  "class_1_name": "T-shirt/top",
+  "class_2_id": 6,
+  "class_2_name": "Shirt",
+  "initial_dataset": "A",
+  "candidate_dataset": "B",
+  "seed": 42,
+  "initial_A_size": 2000,
+  "B_size": 8800,
+  "added_per_class": 2000,
+  "selected_total": 4000,
+  "center_distance": 0.573349267244339,
+  "threshold_divisor": 2.0,
+  "threshold": 0.2866746336221695,
+  "condition": "d_cos(C, f(x)) < d_cos(C1, C2) / 2",
+  "available_candidates": {
+    "T-shirt/top": 2000,
+    "Shirt": 2000
+  },
+  "baseline_metrics": {
+    "experiment": "Experiment 2 two-class",
+    "run_name": "baseline_A",
+    "class_1": "T-shirt/top",
+    "class_2": "Shirt",
+    "train_size": 2000,
+    "validation_size": 1200,
+    "test_size": 2000,
+    "validation_accuracy": 0.8875,
+    "test_accuracy": 0.869,
+    "macro_f1": 0.8689621300555861,
+    "checkpoint_epoch": 10,
+    "checkpoint_stage": 1,
+    "seed": 42
+  },
+  "augmented_metrics": {
+    "experiment": "Experiment 2 two-class",
+    "run_name": "augmented_A_plus_n_each_class",
+    "class_1": "T-shirt/top",
+    "class_2": "Shirt",
+    "train_size": 6000,
+    "validation_size": 1200,
+    "test_size": 2000,
+    "validation_accuracy": 0.9066666666666666,
+    "test_accuracy": 0.888,
+    "macro_f1": 0.8879780436965645,
+    "checkpoint_epoch": 12,
+    "checkpoint_stage": 1,
+    "seed": 42
+  }
+}

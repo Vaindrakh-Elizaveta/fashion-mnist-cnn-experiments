@@ -1,0 +1,16 @@
+{
+  "experiment": "Experiment 2 random balanced selection",
+  "class_1_id": 0,
+  "class_1_name": "T-shirt/top",
+  "class_2_id": 6,
+  "class_2_name": "Shirt",
+  "initial_dataset": "A",
+  "candidate_dataset": "B",
+  "selection_method": "random_balanced",
+  "selection_seed": 3000,
+  "training_seed": 42,
+  "initial_A_size": 2000,
+  "added_per_class": 2000,
+  "selected_total": 4000,
+  "final_train_size": 6000
+}
