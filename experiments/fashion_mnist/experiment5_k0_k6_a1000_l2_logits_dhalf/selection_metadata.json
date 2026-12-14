@@ -1,0 +1,24 @@
+{
+  "experiment": "Experiment 5 two-center normalized L2 logits",
+  "class_1_id": 0,
+  "class_1_name": "T-shirt/top",
+  "class_2_id": 6,
+  "class_2_name": "Shirt",
+  "initial_dataset": "A",
+  "candidate_dataset": "B",
+  "seed": 42,
+  "initial_A_size": 1000,
+  "B_size": 9800,
+  "added_per_class": 1000,
+  "selected_total": 2000,
+  "representation": "logits",
+  "distance_metric": "l2",
+  "condition_id": "d1_lt_d_over_2_and_d2_lt_d",
+  "condition": "K1: d1 < d/2 and d2 < d; K2: d2 < d/2 and d1 < d",
+  "center_distance_d": 1.9999771118164062,
+  "threshold_d_over_2": 0.9999885559082031,
+  "available_candidates": {
+    "T-shirt/top": 3846,
+    "Shirt": 3390
+  }
+}
