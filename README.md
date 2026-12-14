@@ -126,6 +126,25 @@ Fashion-MNIST разделён следующим образом:
 
 Более строгие условия не всегда позволяют сформировать требуемую выборку: при `/4` для `A = 1000` не хватило кандидатов, а при `/3` для `A = 2000` также оказалось недостаточно объектов одного из классов. Сводная таблица сохранена в [`experiment2_two_class_comparison.csv`](experiments/fashion_mnist/comparison/experiment2_two_class_comparison.csv).
 
+## Эксперименты 3–5
+
+После эксперимента 2 были проверены варианты, предложенные для изменения расстояния и представления объектов. Во всех трёх запусках использовались те же два класса, фиксированный `seed = 42`, начальная выборка `A = 1000` и добавление по 1000 изображений каждого класса. Условие эксперимента 3 трактовалось следующим образом:
+
+```text
+K1: d1 < d / 2 и d2 < d
+K2: d2 < d / 2 и d1 < d
+```
+
+| Эксперимент | Представление | Расстояние | Результат |
+|---|---|---|---|
+| Эксперимент 3 | embeddings | cosine | Остановлен: для `Shirt` найдено 992 из 1000 кандидатов |
+| Эксперимент 4 | embeddings | нормированное L2 | Остановлен: для `Shirt` найдено 429 из 1000 кандидатов |
+| Эксперимент 5 | logits | нормированное L2 | Test Accuracy — 0.8570, Macro-F1 — 0.8570 |
+
+Эксперимент 5 выполнился успешно. По сравнению с baseline Test Accuracy увеличилась с `0.8465` до `0.8570`, а количество взаимных ошибок между `T-shirt/top` и `Shirt` уменьшилось с `307` до `286`. Однако результат оказался хуже эксперимента 2 и случайного сбалансированного отбора, для которых Test Accuracy составила `0.8695`.
+
+Остановка экспериментов 3 и 4 является результатом выполнения ограничения по количеству кандидатов, а не ошибкой обучения: при заданном условии невозможно было добавить требуемые 1000 изображений класса `Shirt`. Для эксперимента 5 сохранены checkpoint, история обучения, метрики, выбранные индексы и график объектов в пространстве logits.
+
 ## Единая таблица экспериментов
 
 Сводная таблица собирается из metadata и метрик всех папок в `experiments/fashion_mnist/`:
@@ -133,6 +152,8 @@ Fashion-MNIST разделён следующим образом:
 [`all_experiments_summary.csv`](experiments/fashion_mnist/comparison/all_experiments_summary.csv)
 
 Для бинарного эксперимента используется отдельная таблица [`experiment2_two_class_comparison.csv`](experiments/fashion_mnist/comparison/experiment2_two_class_comparison.csv), содержащая baseline, отбор по центру и случайный сбалансированный отбор для `A = 1000` и `A = 2000`.
+
+Расширенное сравнение экспериментов 2–5 сохранено в [`experiment2_5_two_class_comparison.csv`](experiments/fashion_mnist/comparison/experiment2_5_two_class_comparison.csv).
 
 Она содержит начальный и итоговый размер train, число добавленных изображений, представление, условие EDNNA, финальную и лучшую validation accuracy, номер лучшей итерации, test accuracy, Macro-F1, направленные ошибки, причину остановки, seed и устройство. Для старых запусков, где конфигурация не была записана в metadata, указано `не записано`.
 
@@ -239,6 +260,9 @@ experiments/fashion_mnist/experiment2_k0_k6_a1000_div3/
 experiments/fashion_mnist/experiment2_k0_k6_a1000_random_balanced/
 experiments/fashion_mnist/experiment2_k0_k6_a2000_div2/
 experiments/fashion_mnist/experiment2_k0_k6_a2000_random_balanced/
+experiments/fashion_mnist/experiment3_k0_k6_a1000_cosine_embeddings_dhalf/
+experiments/fashion_mnist/experiment4_k0_k6_a1000_l2_embeddings_dhalf/
+experiments/fashion_mnist/experiment5_k0_k6_a1000_l2_logits_dhalf/
 experiments/fashion_mnist/comparison/
 ```
 
@@ -257,4 +281,5 @@ experiments/fashion_mnist/comparison/all_models_comparison_with_random.csv
 experiments/fashion_mnist/comparison/directed_errors_comparison_with_random.csv
 experiments/fashion_mnist/comparison/all_experiments_summary.csv
 experiments/fashion_mnist/comparison/experiment2_two_class_comparison.csv
+experiments/fashion_mnist/comparison/experiment2_5_two_class_comparison.csv
 ```
