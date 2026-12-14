@@ -1,0 +1,20 @@
+{
+  "experiment": "Experiment 5 two-center normalized L2 logits",
+  "run_name": "augmented_A_plus_n_each_class",
+  "class_1": "T-shirt/top",
+  "class_2": "Shirt",
+  "train_size": 3000,
+  "validation_size": 1200,
+  "test_size": 2000,
+  "validation_accuracy": 0.8716666666666667,
+  "test_accuracy": 0.857,
+  "macro_f1": 0.8569758289150866,
+  "checkpoint_epoch": 15,
+  "checkpoint_stage": 2,
+  "seed": 42,
+  "representation": "logits",
+  "distance_metric": "l2",
+  "condition_id": "d1_lt_d_over_2_and_d2_lt_d",
+  "condition": "K1: d1 < d/2 and d2 < d; K2: d2 < d/2 and d1 < d",
+  "selected_count": 2000
+}
