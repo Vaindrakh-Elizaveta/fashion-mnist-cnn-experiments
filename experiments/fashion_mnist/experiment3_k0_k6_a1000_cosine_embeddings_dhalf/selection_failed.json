@@ -1,0 +1,7 @@
+{
+  "experiment": "Experiment 3 two-center cosine embeddings",
+  "error": "Для класса Shirt найдено 992 объектов, но требуется 1000. Метрика: cosine.",
+  "metric": "cosine",
+  "representation": "embeddings",
+  "condition": "K1: d1 < d/2 and d2 < d; K2: d2 < d/2 and d1 < d"
+}
