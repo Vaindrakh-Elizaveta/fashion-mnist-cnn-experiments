@@ -1,0 +1,7 @@
+{
+  "experiment": "Experiment 4 two-center normalized L2 embeddings",
+  "error": "Для класса Shirt найдено 429 объектов, но требуется 1000. Метрика: l2.",
+  "metric": "l2",
+  "representation": "embeddings",
+  "condition": "K1: d1 < d/2 and d2 < d; K2: d2 < d/2 and d1 < d"
+}
